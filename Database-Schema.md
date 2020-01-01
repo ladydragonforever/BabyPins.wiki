@@ -18,6 +18,7 @@
 |`id`|integer|not null, primary key|
 |`title`|string|not null, indexed, unique|
 |`image_url`|string||
+|`description`|text||
 |`category_id`|integer|not null, indexed, foreign key|
 
 * index on `title`, `unique: true`
@@ -30,6 +31,17 @@
 |`id`|integer|not null, primary key|
 |title|string|not null, indexed, unique|
 * index on `title`, `unique: true`
+
+## `favorites`
+| **column name**   | **data types** | **detail**  |
+| ------------- |:-------------:| -----:|
+|`id`|integer|not null, primary key|
+|`picture_id`|integer|not null, indexed, foreign key|
+|`user_id`|integer|not null, indexed, foreign key|
+
+* `picture_id` references `pictures`
+* `user_id` references `users`
+* index on [:`picture_id`, :`user_id`], `unique: true`
 
 ## `follows`
 | **column name**   | **data types** | **detail**  |
