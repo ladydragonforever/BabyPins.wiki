@@ -15,3 +15,5 @@ Users can pin the pictures they like and the pictures will be organized automati
 
 ## 6. Follow
 Users can follow specific categories and add them to their following list
+
+## 7. Production ReadMe
