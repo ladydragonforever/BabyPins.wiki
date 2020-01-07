@@ -31,7 +31,7 @@
 | **column name**   | **data types** | **detail**  |
 | ------------- |:-------------:| -----:|
 |`id`|integer|not null, primary key|
-|title|string|not null, indexed, unique|
+|`title`|string|not null, indexed, unique|
 * index on `title`, `unique: true`
 
 ## `favorites`
