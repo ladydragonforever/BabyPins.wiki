@@ -63,10 +63,10 @@
 | **column name**   | **data types** | **detail**  |
 | ------------- |:-------------:| -----:|
 |`id`|integer|not null, primary key|
-|`title`|string|not null, indexed, unique|
+|`title`|string|not null, indexed|
 |`user_id`|integer|not null, foreign key|
 
 * `user_id` references `users`
-* index on `title`, `unique: true`
+* index on `title
 
 
