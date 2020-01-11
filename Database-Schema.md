@@ -64,6 +64,7 @@
 | ------------- |:-------------:| -----:|
 |`id`|integer|not null, primary key|
 |`title`|string|not null, indexed|
+|`description`|text||
 |`user_id`|integer|not null, foreign key|
 
 * `user_id` references `users`
