@@ -39,12 +39,11 @@
 | ------------- |:-------------:| -----:|
 |`id`|integer|not null, primary key|
 |`picture_id`|integer|not null, indexed, foreign key|
-|`user_id`|integer|not null, indexed, foreign key|
 |`board_id`|integer|not null, indexed, foreign key|
 
 * `picture_id` references `pictures`
-* `user_id` references `users`
-* index on [:`picture_id`, :`user_id`], `unique: true`
+* `board_id` references `boards`
+* index on [:`picture_id`, :`board_id`], `unique: true`
 * `board_id` references `boards`
 
 ## `follows`
@@ -68,6 +67,6 @@
 |`user_id`|integer|not null, foreign key|
 
 * `user_id` references `users`
-* index on `title
+* index on `title`
 
 
